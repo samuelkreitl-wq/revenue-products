@@ -41,7 +41,7 @@ BUILT FOR STENCILS
 Single, even line weight (about 0.35 mm at PDF size), closed shapes, no gray shading – clean thermal transfers.
 
 TATTOO-USE LICENSE INCLUDED
-Tattoo these on yourself or paying clients as often as you like, resize or modify them for a tattoo, and post photos of the finished work. You may not resell, redistribute or share the files, or reuse them as stock art or merch. Full license: https://samuelkreitl-wq.github.io/room-planner/geo-stencils-license/ (also in LICENSE.txt).
+Tattoo these on yourself or paying clients as often as you like, resize or modify them for a tattoo, and post photos of the finished work. You may not resell, redistribute or share the files, or reuse them as stock art or merch. Full license: https://samuelkreitl-wq.github.io/revenue-products/geo-stencils-license/ (also in LICENSE.txt).
 
 HOW THEY WERE MADE
 Designed for this pack with generative code (algorithmic geometry, AI-assisted). Not traced or copied from anyone's artwork.
@@ -49,7 +49,7 @@ Designed for this pack with generative code (algorithmic geometry, AI-assisted).
 Instant digital download. No physical item ships.
 
 ## License
-The seller, Samuel Kreitl, grants an additional Tattoo-Use License (effective Dec 11, 2026): https://samuelkreitl-wq.github.io/room-planner/geo-stencils-license/
+The seller, Samuel Kreitl, grants an additional Tattoo-Use License (effective Dec 11, 2026): https://samuelkreitl-wq.github.io/revenue-products/geo-stencils-license/
 Buyers must agree to it at checkout by ticking the required agreement box, which links to the license (see CHECKLIST.md section C). The same license text goes on a Payhip custom page; use that Payhip page URL in the checkout box once it exists, and keep the GitHub Pages URL as the stable public copy.
 
 ## Visibility
